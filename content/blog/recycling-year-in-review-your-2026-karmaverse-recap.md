@@ -14,7 +14,7 @@ keywords: >-
   recycling impact calculator India, KarmaCoins rewards, doorstep recycling
   pickup Gurugram, sustainability year in review
 cover: 1
-image: /images/blog/recycling-year-in-review-your-2026-karmaverse-recap-mxoi801m.webp
+image: /images/blog/recycling-year-in-review-your-2026-karmaverse-recap-mxoi9952.webp
 ---
 
 You recycled all year, but did you ever see what it added up to? A pickup in March and a quiz in July are easy to forget. Each one feels small, so the habit starts to feel small too.
